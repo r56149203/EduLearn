@@ -14,9 +14,9 @@ define('ROOT_PATH', dirname(dirname(__FILE__)));
 
 // Database configuration
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'abc');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_NAME', 'edulearn');
+define('DB_USER', 'edulearn_user');
+define('DB_PASS', 'secure_password');
 
 // Create database connection
 try {
@@ -76,6 +76,7 @@ function redirectIfNotAdmin() {
         exit();
     }
 }
+
 
 
 ?>
